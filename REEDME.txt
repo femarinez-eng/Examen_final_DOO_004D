@@ -1,1 +1,0 @@
-se implemento lo pedido, las 3 areas modelo POO, interfaz y MVC, Base de datos, al igual al agregar un rut se debe permanecer a la regla chilena con sus sumas, en pocas palabras matematicas reales usadas en el registro de chile, con un rut real sirve, uno inventado que no siga las matematicas no
