@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0"  xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ejerciciotipoprueba.controller.OrdenController">
+   <children>
+      <TextField fx:id="txtBuscar" layoutX="15.0" layoutY="15.0" prefWidth="400.0" promptText="Buscar por código, cliente, marca o modelo" />
+      <Button layoutX="15.0" layoutY="560.0" onAction="#nuevo" text="Nuevo" />
+      <Button layoutX="90.0" layoutY="560.0" onAction="#editar" text="Editar" />
+      <Button layoutX="160.0" layoutY="560.0" onAction="#eliminar" text="Eliminar" />
+      <TableView fx:id="tblOrdenes" layoutX="15.0" layoutY="55.0" prefHeight="490.0" prefWidth="870.0">
+        <columns>
+          <TableColumn fx:id="colCodigo" prefWidth="80.0" text="Código" />
+          <TableColumn fx:id="colTipo" prefWidth="90.0" text="Tipo" />
+          <TableColumn fx:id="colCliente" prefWidth="120.0" text="Cliente" />
+          <TableColumn fx:id="colMarca" prefWidth="75.0" text="Marca" />
+          <TableColumn fx:id="colModelo" prefWidth="110.0" text="Modelo" />
+          <TableColumn fx:id="colEstado" prefWidth="105.0" text="Estado" />
+          <TableColumn fx:id="colCosto" prefWidth="65.0" text="Costo" />
+          <TableColumn fx:id="colGarantia" prefWidth="65.0" text="Garantía" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

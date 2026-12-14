@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="570.0" prefWidth="260.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ejerciciotipoprueba.controller.FormularioController">
+   <children>
+      <Label layoutX="10.0" layoutY="19.0" text="Tipo:" />
+      <ComboBox fx:id="cmbTipo" onAction="#cambiarTipo" layoutX="80.0" layoutY="15.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="55.0" text="Código:" />
+      <TextField fx:id="txtCodigo" promptText="ORD-0000" layoutX="80.0" layoutY="51.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="91.0" text="RUT:" />
+      <TextField fx:id="txtRut" layoutX="80.0" layoutY="87.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="127.0" text="Nombre:" />
+      <TextField fx:id="txtNombre" layoutX="80.0" layoutY="123.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="163.0" text="Teléfono:" />
+      <TextField fx:id="txtTelefono" layoutX="80.0" layoutY="159.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="199.0" text="Marca:" />
+      <TextField fx:id="txtMarca" layoutX="80.0" layoutY="195.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="235.0" text="Modelo:" />
+      <TextField fx:id="txtModelo" layoutX="80.0" layoutY="231.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="271.0" text="Año:" />
+      <TextField fx:id="txtAnio" layoutX="80.0" layoutY="267.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="307.0" text="Falla:" />
+      <TextField fx:id="txtFalla" layoutX="80.0" layoutY="303.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="343.0" text="Estado:" />
+      <ComboBox fx:id="cmbEstado" layoutX="80.0" layoutY="339.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="379.0" text="GB:" />
+      <TextField fx:id="txtAlmacenamiento" layoutX="80.0" layoutY="375.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="415.0" text="Fuente:" />
+      <ComboBox fx:id="cmbFuente" layoutX="80.0" layoutY="411.0" prefWidth="160.0" />
+      <Label layoutX="10.0" layoutY="451.0" text="Pantalla:" />
+      <ComboBox fx:id="cmbPantalla" layoutX="80.0" layoutY="447.0" prefWidth="160.0" />
+      <CheckBox fx:id="chbCargador" text="Incluye cargador" layoutX="80.0" layoutY="483.0" prefWidth="160.0" />
+      <Button layoutX="80.0" layoutY="525.0" onAction="#guardar" text="Guardar" />
+      <Button layoutX="170.0" layoutY="525.0" onAction="#cerrar" text="Cancelar" />
+   </children>
+</AnchorPane>
