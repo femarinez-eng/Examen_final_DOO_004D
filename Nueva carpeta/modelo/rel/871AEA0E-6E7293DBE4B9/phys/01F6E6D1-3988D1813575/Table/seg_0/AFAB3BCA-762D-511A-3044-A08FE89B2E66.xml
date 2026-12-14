@@ -1,0 +1,36 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="cliente" directorySegmentName="seg_0" id="AFAB3BCA-762D-511A-3044-A08FE89B2E66">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="telefono" id="71FA237C-2732-062D-B4F5-B342B3B3E27F">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nombre" id="B556C514-562D-0D88-0798-B24E3CE6347D">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="rut" id="D69BE7BC-6F6F-BD6F-28A9-014E2E5BB8C3">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="cliente_PK" id="5EFF986D-689F-F80C-1561-B20B42F06489">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

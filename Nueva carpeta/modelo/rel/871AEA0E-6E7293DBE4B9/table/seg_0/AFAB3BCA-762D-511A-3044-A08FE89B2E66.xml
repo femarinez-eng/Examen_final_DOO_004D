@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AFAB3BCA-762D-511A-3044-A08FE89B2E66" name="cliente">
+<sourceDDLFile>mer.ddl</sourceDDLFile>
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<importedID>C7372D66-3F3B-ADB3-A4F2-F7B3F75E8ADE</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="D69BE7BC-6F6F-BD6F-28A9-014E2E5BB8C3">
+<sourceDDLFile>mer.ddl</sourceDDLFile>
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<importedID>81A5402D-FB7A-528D-EAB4-49E9FFD412EB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C94A0B09-ADE6-4B80-9E88-F9F33EDBBBAE</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="B556C514-562D-0D88-0798-B24E3CE6347D">
+<sourceDDLFile>mer.ddl</sourceDDLFile>
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<importedID>A1FCED02-4000-9BF8-0895-35FF19477C35</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>363711C8-BB91-CE34-139C-3ADF579954F5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="71FA237C-2732-062D-B4F5-B342B3B3E27F">
+<sourceDDLFile>mer.ddl</sourceDDLFile>
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<importedID>4C81940B-1DDD-CD9D-EF43-E15F3AB766F7</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>E61F207E-EFD0-D534-DBCC-338C28A8264A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5EFF986D-689F-F80C-1561-B20B42F06489" name="cliente_PK">
+<sourceDDLFile>mer.ddl</sourceDDLFile>
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<importedID>0C73DB6A-35C9-A152-3147-59656EDC037C</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D69BE7BC-6F6F-BD6F-28A9-014E2E5BB8C3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
