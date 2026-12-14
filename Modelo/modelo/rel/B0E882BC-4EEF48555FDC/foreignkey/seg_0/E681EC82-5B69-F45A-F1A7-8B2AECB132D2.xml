@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E681EC82-5B69-F45A-F1A7-8B2AECB132D2" containerWithKeyObject="B11DAD26-D4A2-3111-6D3A-FDFC0087AA55" localFKIndex="F78F0AD2-7484-4507-048F-CEDE633697B6" name="orden_servicio_cliente_FK">
+<sourceDDLFile>mer.ddl</sourceDDLFile>
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<importedID>FF2CFB58-0094-CE3D-354C-B1D042D05C30</importedID>
+<referredTableLongName>cliente</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>644FD037-12B9-4E36-9D7E-1D5F4AA40884</referredTableID>
+<keyObject>5B659BD8-F920-BEA6-C7E9-4FAA71F18233</keyObject>
+<referredKeyID>5B659BD8-F920-BEA6-C7E9-4FAA71F18233</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>rut</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

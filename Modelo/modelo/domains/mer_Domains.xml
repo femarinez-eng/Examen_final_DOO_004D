@@ -1,53 +1,9 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <DomainFile class="oracle.dbtools.crest.model.design.DomainFileWrapper" fileName="mer_Domains">
 <domains>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="CHAR_0_0_1" id="0CAF62D1-E8AF-C5C9-7C42-769435705B4B">
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_30" id="07672554-995F-8F3B-1953-3B18315B697C">
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
-<ownerDesignName>modelo</ownerDesignName>
-<avTSortOrder>0</avTSortOrder>
-<dataTypePrecision>0</dataTypePrecision>
-<dataTypeScale>0</dataTypeScale>
-<dataTypeSize>1</dataTypeSize>
-<fileName>mer_Domains</fileName>
-<logicalDatatype>LOGDT025</logicalDatatype>
-</Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_4_0_0" id="1FC4104D-3882-F454-7D37-18ECEC1474CC">
-<createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
-<ownerDesignName>modelo</ownerDesignName>
-<avTSortOrder>0</avTSortOrder>
-<dataTypePrecision>4</dataTypePrecision>
-<dataTypeScale>0</dataTypeScale>
-<dataTypeSize>0</dataTypeSize>
-<fileName>mer_Domains</fileName>
-<logicalDatatype>LOGDT019</logicalDatatype>
-</Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_100" id="363711C8-BB91-CE34-139C-3ADF579954F5">
-<createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
-<ownerDesignName>modelo</ownerDesignName>
-<avTSortOrder>0</avTSortOrder>
-<dataTypePrecision>0</dataTypePrecision>
-<dataTypeScale>0</dataTypeScale>
-<dataTypeSize>100</dataTypeSize>
-<fileName>mer_Domains</fileName>
-<logicalDatatype>LOGDT024</logicalDatatype>
-</Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_50" id="728C0C44-86C8-DF9A-679C-449079204108">
-<createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
-<ownerDesignName>modelo</ownerDesignName>
-<avTSortOrder>0</avTSortOrder>
-<dataTypePrecision>0</dataTypePrecision>
-<dataTypeScale>0</dataTypeScale>
-<dataTypeSize>50</dataTypeSize>
-<fileName>mer_Domains</fileName>
-<logicalDatatype>LOGDT024</logicalDatatype>
-</Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_30" id="8F8869D5-65BB-E1C1-C7D5-2A2838BB0A15">
-<createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
 <avTSortOrder>0</avTSortOrder>
 <dataTypePrecision>0</dataTypePrecision>
@@ -56,20 +12,31 @@
 <fileName>mer_Domains</fileName>
 <logicalDatatype>LOGDT024</logicalDatatype>
 </Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_200" id="A1B28FDA-00DF-1E93-2537-2779D62539CB">
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_4_0_0" id="0E5C458C-BE91-EB9E-C58B-15805DE2A23E">
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>mer_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="CHAR_0_0_1" id="13ECC668-AB99-941F-1002-656139497007">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
 <avTSortOrder>0</avTSortOrder>
 <dataTypePrecision>0</dataTypePrecision>
 <dataTypeScale>0</dataTypeScale>
-<dataTypeSize>200</dataTypeSize>
+<dataTypeSize>1</dataTypeSize>
 <fileName>mer_Domains</fileName>
-<logicalDatatype>LOGDT024</logicalDatatype>
+<logicalDatatype>LOGDT025</logicalDatatype>
 </Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="CHAR_0_0_8" id="C128F7D6-C033-7E3F-A553-A31B44AEBFC7">
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="CHAR_0_0_8" id="1F10FCC3-6AC9-D639-B2B7-57A436FFB5C0">
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
 <avTSortOrder>0</avTSortOrder>
 <dataTypePrecision>0</dataTypePrecision>
@@ -78,20 +45,9 @@
 <fileName>mer_Domains</fileName>
 <logicalDatatype>LOGDT025</logicalDatatype>
 </Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_20" id="C249660E-2E1A-1920-6C86-4062D0A7477A">
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_12" id="2DC1E5A4-A9EE-53B8-9F13-C4F1DEDBC1AC">
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
-<ownerDesignName>modelo</ownerDesignName>
-<avTSortOrder>0</avTSortOrder>
-<dataTypePrecision>0</dataTypePrecision>
-<dataTypeScale>0</dataTypeScale>
-<dataTypeSize>20</dataTypeSize>
-<fileName>mer_Domains</fileName>
-<logicalDatatype>LOGDT024</logicalDatatype>
-</Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_12" id="C94A0B09-ADE6-4B80-9E88-F9F33EDBBBAE">
-<createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
 <avTSortOrder>0</avTSortOrder>
 <dataTypePrecision>0</dataTypePrecision>
@@ -100,9 +56,42 @@
 <fileName>mer_Domains</fileName>
 <logicalDatatype>LOGDT024</logicalDatatype>
 </Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_10" id="D90C8741-17BA-86D7-8010-5B298B92A538">
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_50" id="35810362-E9BA-0C9C-EA7C-6FFBAC6CB49E">
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>50</dataTypeSize>
+<fileName>mer_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_100" id="54B4218B-EAB4-2909-5CFF-5D4CB0F83403">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>100</dataTypeSize>
+<fileName>mer_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_20" id="7DE45962-66AC-A44C-5437-DD8C91DB424D">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>20</dataTypeSize>
+<fileName>mer_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_10" id="9ABD01E2-DE72-5908-2826-36C0DB8FF8E9">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
 <avTSortOrder>0</avTSortOrder>
 <dataTypePrecision>0</dataTypePrecision>
@@ -111,9 +100,20 @@
 <fileName>mer_Domains</fileName>
 <logicalDatatype>LOGDT024</logicalDatatype>
 </Domain>
-<Domain class="oracle.dbtools.crest.model.design.Domain" name="CHAR_0_0_9" id="E61F207E-EFD0-D534-DBCC-338C28A8264A">
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_200" id="B033680C-5874-33BA-3C14-7ABD84621EFC">
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>200</dataTypeSize>
+<fileName>mer_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="CHAR_0_0_9" id="ED652ACA-93A5-087E-7F95-2F4D2E6D07E3">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
 <avTSortOrder>0</avTSortOrder>
 <dataTypePrecision>0</dataTypePrecision>

@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="orden_servicio" directorySegmentName="seg_0" id="B11DAD26-D4A2-3111-6D3A-FDFC0087AA55">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="codigo" id="012F5E97-D02E-0E1A-C456-789D1E274F05">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="descripcion_falla" id="3E798629-FFDB-2FF5-1C39-1A055502AA8F">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="incluye_cargador" id="41FAB26E-184A-5A14-BD70-B7B39A273241">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="estado" id="5DB8444E-329C-B4DC-F5D1-D25A68027B1E">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="anio_lanzamiento" id="7833DF45-4B64-128E-97F6-BD3BC9DDF899">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="tipo" id="8773D4B4-BB21-A894-9F5E-4472263CC91C">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="marca" id="90F7C7B1-3591-9329-3346-74FDDAFA8EDA">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="rut_cliente" id="D7EBE752-37BD-2C53-8623-EDBE2E9B6C66">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="tipo_pantalla" id="E10073CA-E40A-395D-D5CA-A4C52C35E9C6">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="almacenamiento" id="E3505889-0733-0DE1-D9D4-19691A86355F">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="fuente_poder" id="EBC5C10A-8CC3-42D9-EAD6-C7D379BF1457">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="modelo" id="FA2C70BF-3B4A-7FAF-BA9D-58763C7B0B40">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="orden_servicio_cliente_FK" id="F78F0AD2-7484-4507-048F-CEDE633697B6">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="orden_servicio_PK" id="96B9FB5C-F71D-A75D-AD75-288F09142E0F">
+<createdBy>Administrator</createdBy>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
+<ownerDesignName>modelo</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

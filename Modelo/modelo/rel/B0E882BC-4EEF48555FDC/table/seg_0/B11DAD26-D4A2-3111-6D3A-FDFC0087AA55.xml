@@ -1,188 +1,188 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BA102763-22C8-3883-5264-73B5599C24E5" name="orden_servicio">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B11DAD26-D4A2-3111-6D3A-FDFC0087AA55" name="orden_servicio">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>0E29F941-7CC9-70ED-7A1C-D3279384BE12</importedID>
+<importedID>56DAF768-D5EF-0892-2906-C9C765B8E1D8</importedID>
 <allowColumnReorder>false</allowColumnReorder>
 <existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
 <parsed>true</parsed>
 <columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
-<Column name="codigo" id="747480E8-06C3-AD04-8C27-149DFAC75773">
+<Column name="codigo" id="012F5E97-D02E-0E1A-C456-789D1E274F05">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>94EFCF75-D47C-8F95-537F-D372710F482C</importedID>
+<importedID>EDB2FCD8-3C23-0031-8FFF-6A042C7E94BB</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
-<domain>C128F7D6-C033-7E3F-A553-A31B44AEBFC7</domain>
+<domain>1F10FCC3-6AC9-D639-B2B7-57A436FFB5C0</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="tipo" id="1686BFD4-4FE8-0504-F525-078F81D2B868">
+<Column name="tipo" id="8773D4B4-BB21-A894-9F5E-4472263CC91C">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>D5DCC205-3834-276C-3CCF-A74F916AAB74</importedID>
+<importedID>C5A4B866-65D0-9620-38D7-7EE6B4138061</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>C249660E-2E1A-1920-6C86-4062D0A7477A</domain>
+<domain>7DE45962-66AC-A44C-5437-DD8C91DB424D</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="rut_cliente" id="8561A69C-2348-249E-76C0-0D0D2328FDF3">
+<Column name="rut_cliente" id="D7EBE752-37BD-2C53-8623-EDBE2E9B6C66">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>2AEE548D-D655-B28D-81D7-BBA57261C5A9</importedID>
+<importedID>C184957D-6A8E-BD91-9C1A-1598F495A656</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>C94A0B09-ADE6-4B80-9E88-F9F33EDBBBAE</domain>
+<domain>2DC1E5A4-A9EE-53B8-9F13-C4F1DEDBC1AC</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 <associations>
-<colAssociation fkAssociation="084CF7A3-3869-1C97-9560-C77E3805A599" referredColumn="D69BE7BC-6F6F-BD6F-28A9-014E2E5BB8C3"/>
+<colAssociation fkAssociation="E681EC82-5B69-F45A-F1A7-8B2AECB132D2" referredColumn="B0A2027A-6E03-8B08-8753-70E9288B4507"/>
 </associations>
 </Column>
-<Column name="marca" id="5D0EDBA9-F039-1B8C-8701-FBE4A9CA4262">
+<Column name="marca" id="90F7C7B1-3591-9329-3346-74FDDAFA8EDA">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>A2F44DD4-42AE-87DF-108A-5EB17721B142</importedID>
+<importedID>208A479A-3923-A390-5E6D-D085CCA9ED0B</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>728C0C44-86C8-DF9A-679C-449079204108</domain>
+<domain>35810362-E9BA-0C9C-EA7C-6FFBAC6CB49E</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="modelo" id="E44D7893-3BB1-8218-0D2F-2807F15479D9">
+<Column name="modelo" id="FA2C70BF-3B4A-7FAF-BA9D-58763C7B0B40">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>98AFA35C-59AC-A7EF-BD22-088EB5353331</importedID>
+<importedID>3746AE9D-86B1-9F1C-0D8F-254361D25E24</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>728C0C44-86C8-DF9A-679C-449079204108</domain>
+<domain>35810362-E9BA-0C9C-EA7C-6FFBAC6CB49E</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="anio_lanzamiento" id="3186F59C-D4D8-6555-0AFD-4554BD44FC2F">
+<Column name="anio_lanzamiento" id="7833DF45-4B64-128E-97F6-BD3BC9DDF899">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>A63C96BC-6CCB-AEE8-8946-314224629CD8</importedID>
+<importedID>B46C7401-7816-BDC0-22D0-D1C8C3B27880</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<domain>1FC4104D-3882-F454-7D37-18ECEC1474CC</domain>
+<domain>0E5C458C-BE91-EB9E-C58B-15805DE2A23E</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="descripcion_falla" id="6CB91B89-0A06-096C-A352-5F3F8EBE9AEA">
+<Column name="descripcion_falla" id="3E798629-FFDB-2FF5-1C39-1A055502AA8F">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>14DE99DA-9557-BC3D-2EF8-A17244EB222F</importedID>
+<importedID>06790A5E-616E-44DC-8411-1F97FB2ECF8E</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>A1B28FDA-00DF-1E93-2537-2779D62539CB</domain>
+<domain>B033680C-5874-33BA-3C14-7ABD84621EFC</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="estado" id="F3B4FB0B-E011-CD27-F467-BBF3CAA9FF55">
+<Column name="estado" id="5DB8444E-329C-B4DC-F5D1-D25A68027B1E">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>3DC00556-9488-405A-98AC-9298DE52020B</importedID>
+<importedID>E790F3C8-1A10-5DEF-209B-E5851052D2CA</importedID>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>8F8869D5-65BB-E1C1-C7D5-2A2838BB0A15</domain>
+<domain>07672554-995F-8F3B-1953-3B18315B697C</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="almacenamiento" id="B589DF43-1B01-DC62-209D-092C082D877F">
+<Column name="almacenamiento" id="E3505889-0733-0DE1-D9D4-19691A86355F">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>2404FB28-5D57-5C43-E417-369C7938BE8F</importedID>
+<importedID>652E4282-1978-9704-6DD5-206E9569B163</importedID>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <logicalDatatype>LOGDT019</logicalDatatype>
-<domain>1FC4104D-3882-F454-7D37-18ECEC1474CC</domain>
+<domain>0E5C458C-BE91-EB9E-C58B-15805DE2A23E</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="fuente_poder" id="0D4119BC-482C-2C65-0C2A-7C08D0127F3B">
+<Column name="fuente_poder" id="EBC5C10A-8CC3-42D9-EAD6-C7D379BF1457">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>B446DFB1-E5E2-0459-4FA7-AE6F75CB0D20</importedID>
+<importedID>DB84417B-39EA-FCD0-3015-E58CDC89F4B3</importedID>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>D90C8741-17BA-86D7-8010-5B298B92A538</domain>
+<domain>9ABD01E2-DE72-5908-2826-36C0DB8FF8E9</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="tipo_pantalla" id="36A03486-B555-5C43-5AB0-DF95B467B14F">
+<Column name="tipo_pantalla" id="E10073CA-E40A-395D-D5CA-A4C52C35E9C6">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>14B8A919-3C4D-8B8D-7976-65DEADD4AED5</importedID>
+<importedID>E05CCC51-C89D-AED4-F4B9-A1A3CF7422BA</importedID>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <logicalDatatype>LOGDT024</logicalDatatype>
-<domain>D90C8741-17BA-86D7-8010-5B298B92A538</domain>
+<domain>9ABD01E2-DE72-5908-2826-36C0DB8FF8E9</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
-<Column name="incluye_cargador" id="198C6168-683C-22F8-EA95-408BF15DF795">
+<Column name="incluye_cargador" id="41FAB26E-184A-5A14-BD70-B7B39A273241">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>AA08936F-6A4D-DF40-F0BB-98D24E068BEA</importedID>
+<importedID>AEB2BEFB-4F98-2133-0A42-C581ADFD301D</importedID>
 <nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <logicalDatatype>LOGDT025</logicalDatatype>
-<domain>0CAF62D1-E8AF-C5C9-7C42-769435705B4B</domain>
+<domain>13ECC668-AB99-941F-1002-656139497007</domain>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 </columns>
 <indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
-<ind_PK_UK id="8DF30891-4961-2C63-FCC8-CCED77CEAE52" name="orden_servicio_PK">
+<ind_PK_UK id="96B9FB5C-F71D-A75D-AD75-288F09142E0F" name="orden_servicio_PK">
 <sourceDDLFile>mer.ddl</sourceDDLFile>
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
-<importedID>1E4C7ECF-A736-3105-EEB8-A499405A91DC</importedID>
+<importedID>A09C04A0-CF77-906C-CFE2-790CD98859F9</importedID>
 <pk>true</pk>
 <indexState>Primary Constraint</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="747480E8-06C3-AD04-8C27-149DFAC75773"/>
+<colUsage columnID="012F5E97-D02E-0E1A-C456-789D1E274F05"/>
 </indexColumnUsage>
 </ind_PK_UK>
-<ind_PK_UK id="B09F1D55-D3F5-C7CE-05DF-6D097D38D548" name="orden_servicio_cliente_FK">
+<ind_PK_UK id="F78F0AD2-7484-4507-048F-CEDE633697B6" name="orden_servicio_cliente_FK">
 <createdBy>Administrator</createdBy>
-<createdTime>2026-12-14 05:44:37 UTC</createdTime>
+<createdTime>2026-12-14 05:54:11 UTC</createdTime>
 <ownerDesignName>modelo</ownerDesignName>
 <indexState>Foreign Key</indexState>
 <isSurrogateKey>false</isSurrogateKey>
 <indexColumnUsage>
-<colUsage columnID="8561A69C-2348-249E-76C0-0D0D2328FDF3"/>
+<colUsage columnID="D7EBE752-37BD-2C53-8623-EDBE2E9B6C66"/>
 </indexColumnUsage>
 </ind_PK_UK>
 </indexes>
